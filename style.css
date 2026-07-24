@@ -1,0 +1,74 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ffb6e6,#d291ff,#8f5cff);
+    font-family:Arial, sans-serif;
+}
+
+h1{
+    font-family: 'Playfair Display', serif;
+    font-size: 75px;
+    color: white;
+    letter-spacing: 4px;
+    text-shadow: 0 0 20px rgba(255,255,255,0.5);
+    margin-bottom: 20px;
+}
+
+img{
+    width:300px;
+    border-radius:20px;
+    box-shadow:0 0 25px rgba(255,255,255,.4);
+    margin-bottom:20px;
+}
+
+audio{
+    width:300px;
+}
+.contenedor{
+    position:relative;
+    z-index:2;
+}
+
+.estrellas{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    pointer-events:none;
+}
+
+.estrellas span{
+    position:absolute;
+    font-size:30px;
+    animation:brillar 2s infinite alternate;
+}
+
+.estrellas span:nth-child(1){top:10%; left:15%;}
+.estrellas span:nth-child(2){top:20%; right:20%;}
+.estrellas span:nth-child(3){top:35%; left:8%;}
+.estrellas span:nth-child(4){top:40%; right:10%;}
+.estrellas span:nth-child(5){bottom:25%; left:18%;}
+.estrellas span:nth-child(6){bottom:15%; right:18%;}
+.estrellas span:nth-child(7){bottom:8%; left:45%;}
+.estrellas span:nth-child(8){top:12%; left:50%;}
+
+@keyframes brillar{
+    from{
+        opacity:0.3;
+        transform:scale(0.8);
+    }
+    to{
+        opacity:1;
+        transform:scale(1.3);
+    }
+}
